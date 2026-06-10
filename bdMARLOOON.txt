@@ -1,0 +1,13 @@
+| Concepto                          | Valor                                                                     |
+| --------------------------------- | ------------------------------------------------------------------------- |
+| Instancia RDS                     | `basededatosmarloncianaversion2`                                          |
+| Base de datos interna             | `BaseDeDatosMarloncianaV2`                                                |
+| Usuario maestro                   | `ChunchunmaruDos`                                                         |
+| Contraseña                        | `Constantinopla1453`                                                      |
+| Host / Endpoint / Punto de enlace | `basededatosmarloncianaversion2.cruneqgog6mp.us-west-2.rds.amazonaws.com` |
+| Puerto                            | `3306`                                                                    |
+| Motor                             | `MySQL 8.4`                                                               |
+| Acceso público                    | `Sí`                                                                      |
+| Grupo de seguridad                | `default (sg-09d8e75a2dd9035e0)`                                          |
+| Región                            | `us-west-2`                                                               |
+| VPC                               | `vpc-0a7bab9b4b3b81990`                                                   |
